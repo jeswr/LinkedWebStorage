@@ -66,7 +66,7 @@
     "rdf-vocabulary": "^1.0.1"
   },
   "devDependencies": {
-    "@solid/community-server": "github:jeswr/CommunitySolidServer#feat/next-major-upstream-fixes",
+    "@solid/community-server": "github:jeswr/CommunitySolidServer#sc/next-major-2026-12",
     "@swc/jest": "^0.2.39",
     "@tsconfig/node20": "^20.1.6",
     "@types/fs-extra": "^11.0.2",
